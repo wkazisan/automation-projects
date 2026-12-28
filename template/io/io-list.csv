@@ -1,0 +1,4 @@
+Address,Device,Type,Description
+I0.0,Start PB,DI,Start
+I0.1,Stop PB,DI,Stop
+Q0.0,Motor contactor,DO,Motor run
